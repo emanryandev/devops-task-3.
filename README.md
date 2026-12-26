@@ -5,7 +5,7 @@ Terraform exercise that provisions a local Docker container running Nginx with t
 
 ## Provisioning diagram
 
-![Terraform Docker provisioning](docs/diagrams/devops_task3_terraform.png)
+<p align="center"><img src="docs/diagrams/devops_task3_terraform.png" alt="Terraform Docker provisioning" width="478"></p>
 
 ## Repository contents
 
